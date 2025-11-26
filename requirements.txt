@@ -1,0 +1,11 @@
+torch
+pytorch-lightning
+transformers
+einops
+addict
+easydict
+pillow
+accelerate
+easyocr
+torchvision
+

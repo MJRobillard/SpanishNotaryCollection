@@ -1,0 +1,10 @@
+# Additional requirements for DeepSeek-OCR
+# Note: These are in addition to the base requirements.txt
+einops
+addict
+easydict
+pillow
+accelerate
+# Optional: flash-attn for GPU acceleration (requires CUDA)
+# pip install flash-attn==2.7.3 --no-build-isolation
+

@@ -1,0 +1,57 @@
+{
+  "total_images": 80,
+  "processed": 5,
+  "failed": 0,
+  "ocr_engine": "EasyOCR",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "results": [
+    {
+      "image": "100",
+      "status": "success",
+      "text_length": 1522,
+      "num_regions": 214,
+      "avg_confidence": 0.20838999549697793,
+      "output_file": "dataset\\EasyOCR_Results\\100_ocr.txt",
+      "details_file": "dataset\\EasyOCR_Results\\100_ocr_details.json"
+    },
+    {
+      "image": "101",
+      "status": "success",
+      "text_length": 2410,
+      "num_regions": 324,
+      "avg_confidence": 0.19844387622098222,
+      "output_file": "dataset\\EasyOCR_Results\\101_ocr.txt",
+      "details_file": "dataset\\EasyOCR_Results\\101_ocr_details.json"
+    },
+    {
+      "image": "102",
+      "status": "success",
+      "text_length": 2008,
+      "num_regions": 250,
+      "avg_confidence": 0.1978598051661286,
+      "output_file": "dataset\\EasyOCR_Results\\102_ocr.txt",
+      "details_file": "dataset\\EasyOCR_Results\\102_ocr_details.json"
+    },
+    {
+      "image": "103",
+      "status": "success",
+      "text_length": 685,
+      "num_regions": 76,
+      "avg_confidence": 0.17466932332818894,
+      "output_file": "dataset\\EasyOCR_Results\\103_ocr.txt",
+      "details_file": "dataset\\EasyOCR_Results\\103_ocr_details.json"
+    },
+    {
+      "image": "105",
+      "status": "success",
+      "text_length": 1863,
+      "num_regions": 196,
+      "avg_confidence": 0.21427239430075196,
+      "output_file": "dataset\\EasyOCR_Results\\105_ocr.txt",
+      "details_file": "dataset\\EasyOCR_Results\\105_ocr_details.json"
+    }
+  ]
+}

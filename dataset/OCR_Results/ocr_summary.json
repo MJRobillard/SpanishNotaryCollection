@@ -1,0 +1,22 @@
+{
+  "total_images": 80,
+  "processed": 0,
+  "failed": 3,
+  "results": [
+    {
+      "image": "100",
+      "status": "failed",
+      "error": "'DynamicCache' object has no attribute 'seen_tokens'"
+    },
+    {
+      "image": "101",
+      "status": "failed",
+      "error": "'DynamicCache' object has no attribute 'seen_tokens'"
+    },
+    {
+      "image": "102",
+      "status": "failed",
+      "error": "'DynamicCache' object has no attribute 'seen_tokens'"
+    }
+  ]
+}
